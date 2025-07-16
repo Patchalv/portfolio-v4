@@ -1,9 +1,21 @@
 export const jobData = [
     {
+        id: 0,
+        title: 'Software Engineer (Fintech)',
+        url: 'https://www.mews.com',
+        dates: '2025 — PRESENT',
+        description: 'Cloud-native, Mews PMS is an innovative hospitality management system that enables automation to boost revenue and empowers remarkable guest experiences.',
+        achievements: [
+            '€12.43 million processed through multicurrency payments in first 3 months of launching.',
+            '90% properties adopting the new payment solution.',
+        ],
+        tags: ['React', 'TypeScript', 'Styled Components', 'Design Systems', 'React Query']       
+    },
+    {
         id: 1,
         title: 'Software Engineer',
         url: 'https://www.novatalent.com/',
-        dates: '2024 — PRESENT',
+        dates: '2024 — 2025',
         description: 'Nova is a fast-growing tech startup in the headhunting industry with a global community of high-level talent with over 20,000 users living in 95 countries around the world.',
         achievements: [
             'Developed new features for membership frontend using React, TypeScript, NextJS, and Tailwind.',
