@@ -1,5 +1,13 @@
 export const projectData = [
     {
+        name: "Eat Thirty Plants Mobile App",
+        description: "Expo react native mobile app for iOS and android available on live on app stores.",
+        tags: ["React Native", "TypeScript", "Expo", "Tailwind CSS", "Supabase", "Authentication"],
+        linkLive: "https://www.eatthirtyplants.com",
+        linkGithub: "",
+        year: "2025"
+    },
+    {
         name: "Pokemon API",
         description: "Catalogue of the original 151 pokemon fetched using the poke-api",
         tags: ["React", "Material-UI", "PokeApi"],
